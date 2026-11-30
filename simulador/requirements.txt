@@ -1,0 +1,8 @@
+# Dependencias del simulador (sim/, charts/, schema/, fichas/) y de prototipo/build_data.py.
+# Se instalan en el mismo venv del backend:
+#   backend\venv\Scripts\pip install -r simulador\requirements.txt
+numpy==2.5.4
+pandas==3.1.1
+scipy==1.18.1
+matplotlib==3.11.2
+jsonschema==4.26.0

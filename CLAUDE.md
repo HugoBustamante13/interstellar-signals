@@ -54,7 +54,8 @@ Documentos en `docs/equipo/`:
 
 Los scripts de `simulador/` resuelven rutas relativas a `simulador/`: correrlos desde
 ahí (`cd simulador && python sim/simulator.py --out out`). Dependencias:
-`pip install numpy pandas scipy matplotlib jsonschema`.
+`pip install -r simulador/requirements.txt` (numpy, pandas, scipy, matplotlib, jsonschema;
+versiones fijas), en el mismo venv del backend.
 
 ## Indicadores
 Simulador / semáforo (8): FC en reposo (`hr_rest`), presión sistólica y diastólica

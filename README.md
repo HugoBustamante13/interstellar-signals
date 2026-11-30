@@ -42,7 +42,7 @@ It runs at `http://localhost:5173` and proxies `/api` to the backend.
 ### Simulator
 ```bash
 cd simulador
-pip install numpy pandas scipy matplotlib jsonschema
+pip install -r requirements.txt   # numpy, pandas, scipy, matplotlib, jsonschema
 python sim/simulator.py --out out_prueba     # generates data + traffic light (~1 s)
 python schema/validate.py out/mission_synthetic.json
 ```
